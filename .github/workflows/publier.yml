@@ -1,0 +1,40 @@
+# Signe un brouillon de version, puis le publie si on le demande. Lance par tools/publier.sh (depot du code), jamais tout seul.
+# La cle privee est le secret CLE_SIGNATURE de ce depot. Le mod est compile ailleurs : ici, on verifie le paquet et on signe.
+name: Signer une version
+run-name: Version ${{ inputs.version }}${{ inputs.publier && ' (publication)' || ' (essai, reste en brouillon)' }}
+on:
+  workflow_dispatch:
+    inputs:
+      version: { description: "Version, comme 1.2.0", required: true, type: string }
+      publier: { description: "Rendre la version publique apres la signature", required: true, type: boolean, default: false }
+permissions:
+  contents: write
+concurrency: version
+jobs:
+  signer:
+    runs-on: windows-latest
+    timeout-minutes: 10
+    defaults: { run: { shell: powershell } }
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      VERSION: ${{ inputs.version }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { persist-credentials: false }
+      - name: Prendre le brouillon
+        run: |
+          if ($env:VERSION -notmatch '^\d+\.\d+\.\d+$') { throw 'Version incorrecte' }
+          if ((gh release view "v$env:VERSION" --json isDraft -q .isDraft) -ne 'true') { throw 'Brouillon absent, ou version deja publiee' }
+          gh release download "v$env:VERSION" --dir paquet --pattern RDR2VR.zip --pattern notes-version.txt; if ($LASTEXITCODE) { throw 'Paquet introuvable' }
+      - name: Verifier et signer
+        env:
+          CLE_SIGNATURE: ${{ secrets.CLE_SIGNATURE }}
+        run: ./signer.ps1 -Dossier paquet -Notes paquet/notes-version.txt -Publique cle_maj.h -Version $env:VERSION
+      - name: Joindre la signature
+        run: |
+          gh release upload "v$env:VERSION" paquet/maj.txt paquet/maj.txt.sig --clobber; if ($LASTEXITCODE) { throw 'Envoi impossible' }
+          gh release delete-asset "v$env:VERSION" notes-version.txt --yes; if ($LASTEXITCODE) { throw 'Nettoyage impossible' }
+      - name: Publier
+        if: ${{ inputs.publier }}
+        run: gh release edit "v$env:VERSION" --draft=false --latest; if ($LASTEXITCODE) { throw 'Publication impossible' }
