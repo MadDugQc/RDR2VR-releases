@@ -1,11 +1,12 @@
 # RDR2 VR
 
+**[Join our Discord · Rejoindre le Discord](https://discord.gg/EqEh7mcE3)**
+
 **Free VR mod for Red Dead Redemption 2 on PC.** Story mode, DirectX 12, real hands: draw from the holster, reload round by round, hold the reins, open the satchel. Fan project, still experimental.
 
 **[Français plus bas](#français)**
 
-> [!NOTE]
-> **No version is out yet.** The first one will show up in [Releases](../../releases).
+**[Download RDR2VR.zip](https://github.com/MadDugQc/RDR2VR-releases/releases/latest/download/RDR2VR.zip)** · [Release notes](https://github.com/MadDugQc/RDR2VR-releases/releases/latest)
 
 **Contents**
 
@@ -76,7 +77,7 @@ The default settings are a good start. If the game is slow, lower things in this
 
 1. Load a save in a quiet place, away from people. **Punches really hit.**
 2. Press **Menu** on the left controller. This is the VR menu: point at it and pull the trigger.
-3. On the **Body** page, choose "Calibrate in 3 poses, arms straight". Holsters and belt then match your height.
+3. On the **Calibration** page, choose "Calibrate your body in 4 poses". Holsters and belt then match your height.
 4. On the **Home** page, "Guide" shows every gesture, inside the headset.
 5. Practise: put your right hand on your right hip, squeeze the grip, and you hold your revolver. Let go, and it goes back.
 
@@ -299,8 +300,9 @@ A file ending in `.orig-launcher` is one of yours that the launcher replaced: re
 
 **Mod VR gratuit pour Red Dead Redemption 2 sur PC.** Mode histoire, DirectX 12, de vraies mains : dégaine à la hanche, recharge balle par balle, tiens les rênes, ouvre la sacoche. Projet de fan, encore expérimental.
 
-> [!NOTE]
-> **Aucune version n'est publiée pour l'instant.** La première apparaîtra dans [Releases](../../releases).
+**[Rejoindre le Discord](https://discord.gg/EqEh7mcE3)**
+
+**[Télécharger RDR2VR.zip](https://github.com/MadDugQc/RDR2VR-releases/releases/latest/download/RDR2VR.zip)** · [Notes de version](https://github.com/MadDugQc/RDR2VR-releases/releases/latest)
 
 **Sommaire**
 
@@ -371,7 +373,7 @@ Les réglages d'origine sont un bon départ. Si le jeu est lent, baisse dans cet
 
 1. Charge une partie dans un endroit calme, loin des gens. **Les coups touchent pour de vrai.**
 2. Appuie sur **Menu**, manette gauche. C'est le menu VR : pointe et presse la gâchette.
-3. Page **Corps**, choisis « Calibrer en 3 poses, bras tendus ». Les étuis et la ceinture suivent alors ta taille.
+3. Page **Calibration**, choisis « Calibrer le corps en 4 poses ». Les étuis et la ceinture suivent alors ta taille.
 4. Page **Accueil**, « Guide » montre tous les gestes, dans le casque.
 5. Essaie : main droite sur la hanche droite, serre la poignée, tu tiens ton revolver. Relâche, il se range.
 
