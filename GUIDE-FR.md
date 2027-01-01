@@ -2,7 +2,7 @@
 
 [Accueil](README.md) · [English](GUIDE-EN.md) · [Télécharger](https://github.com/MadDugQc/RDR2VR-releases/releases/latest/download/RDR2VR.zip) · [Discord](https://discord.gg/EqEh7mcE3)
 
-Écrit pour la version 0.8.0. Lis les parties 1 à 4 avant de jouer. Le reste se consulte au besoin.
+Écrit pour la version 0.8.1. Lis les parties 1 à 4 avant de jouer. Le reste se consulte au besoin.
 
 1. [Avant d'installer](#1-avant-dinstaller)
 2. [Installer, étape par étape](#2-installer-étape-par-étape)
@@ -44,7 +44,7 @@ Tout est décrit pour un droitier, avec les réglages d'origine.
 
 **Il te faut :**
 
-- Red Dead Redemption 2 sur PC (Epic, Steam ou Rockstar), à jour. Le mod est développé avec la version 1.0.1491.50 du jeu.
+- Red Dead Redemption 2 sur PC (Epic, Steam ou Rockstar), à jour, en version **1.0.1491.50**. Le lanceur refuse une version plus vieille et te prévient si elle est plus récente.
 - Windows 64 bits, avec au moins **11 Go de mémoire libre** au moment de lancer le jeu.
 - Un casque VR relié au PC par Virtual Desktop, SteamVR ou Meta Quest Link.
 - Deux manettes VR.
@@ -320,6 +320,7 @@ Arme dans la main gauche : **X** remplace **A**, et **Y** remplace **B**.
 | Tirer en rafale (pompe, levier) | garde la gâchette pressée et manœuvre l'arme. Chaque cycle tire |
 | Tenir quelqu'un en joue | pointe l'arme sur la personne en la regardant |
 | Donner un coup de poing | poignée et gâchette serrées, frappe pour de vrai |
+| Bagarre de mission | lance juste le bras vers l'avant, d'un geste vif, sans bouton ; ramène-le avant le coup suivant |
 | Bloquer | lève les deux poings fermés près du visage |
 | Donner un coup de crosse | frappe avec le bas de l'arme de poing, ou la crosse d'une arme longue tenue à deux mains |
 | Faire tourner un pistolet | tiens **B** et balance le poignet de haut en bas. Relâche pour le rattraper |
@@ -516,7 +517,7 @@ L'histoire n'a pas encore été jouée au complet avec le mod. **Sauvegarde avan
 | Moment | Quoi faire |
 |---|---|
 | Poker, pêche, corde, corvées, dressage | les boutons et les sticks vont au jeu tout seuls. Suis l'écran |
-| Interrogatoire | regarde la personne pour te concentrer, puis tiens **B** ou **Y** pour choisir |
+| Interrogatoire | regarde la personne pour te concentrer, puis tiens **B** ou **Y** pour choisir. Le regard ne prend pas après 1,5 s ? Tiens la gâchette d'une main libre |
 | Tutoriel du Dead Eye | double clic sur **A**, arme en main |
 | « Vise-le », « menace-le » | pointe ton arme sur la personne en la regardant |
 | Vue décalée après une scène | menu VR, « Recentrer la vue » |
@@ -550,11 +551,11 @@ Les réglages d'origine sont un bon départ.
 
 | Niveau | Effet |
 |---|---|
+| Optimisé VR (recommandé) | niveau d'origine : belles textures, décor visible de très loin, effets chers allégés |
 | Performance | le plus d'images par seconde : ombres, eau et brouillard simples |
-| Équilibré | ombres et arbres élevés, effets chers réduits. Niveau d'origine |
+| Équilibré | ombres et arbres élevés, effets chers réduits |
 | Élevé | textures Ultra, bonnes ombres et bonne lumière |
 | Ultra VR | au maximum partout où ça se voit dans un casque |
-| Optimisé VR | belles textures, décor visible de très loin, effets chers allégés |
 | Mes réglages du jeu | rien n'est changé, même ce qui gêne en VR |
 
 Ces niveaux ne changent pas les réglages du jeu sur écran.
@@ -619,6 +620,12 @@ Change une seule chose à la fois, dans cet ordre :
 
 ## 20. Résoudre un problème
 
+### Le jeu ou la VR ne part pas
+
+Clique **Diagnostic** dans le lanceur. Il dit jusqu'où le démarrage est allé, la cause probable et quoi faire. Il marche aussi après coup, quand le jeu s'est fermé tout seul.
+
+**Copier le diagnostic** met le détail dans le presse-papiers, prêt à coller sur Discord. Rien n'est envoyé tout seul. Ton nom Windows, celui du PC et tes courriels sont retirés.
+
 ### Installation et démarrage
 
 | Problème | Solution |
@@ -628,10 +635,15 @@ Change une seule chose à la fois, dans cet ordre :
 | « dxgi.dll appartient à un autre programme » | un autre mod utilise ce fichier. Retire-le d'abord |
 | « Ce n'est pas l'archive de Script Hook » | tu as cliqué une publicité. Reprends le petit « Download » du tableau |
 | « Aucun runtime OpenXR » | installe et ouvre Virtual Desktop, SteamVR ou Meta Quest Link |
+| « Ton jeu est trop vieux » | mets le jeu à jour dans Steam, Epic ou Rockstar, puis vérifie le dossier choisi avec « Parcourir » |
+| « Version du jeu pas encore essayée » | regarde s'il existe une mise à jour du mod. Tu peux essayer quand même, mais la VR peut ne pas partir |
 | « Mémoire presque pleine » | ferme des programmes ou redémarre le PC |
 | « Réglages du jeu introuvables » | lance le jeu une fois sur écran, puis ferme-le |
 | « La boutique du jeu n'a pas répondu » | ouvre le jeu depuis Epic, Steam ou Rockstar. La VR partira quand même |
 | « Casque non détecté » | connecte le casque. La VR partira ensuite toute seule |
+| « ReShade ne s'est pas chargé » | vérifie le dossier du jeu et la quarantaine de l'antivirus, puis refais « Installation » |
+| « ReShade n'a pas chargé le mod » | il faut ReShade 6.9.1 avec add-ons : efface `dxgi.dll` du dossier du jeu, puis refais « Installation » |
+| « Le module VR ne s'est pas chargé » | regarde la quarantaine de l'antivirus : `logic.dll` |
 | « Casque sur une autre carte graphique » | Windows : Paramètres, Affichage, Graphiques. Mets le jeu et le casque sur la même carte |
 
 ### En jeu
@@ -656,7 +668,7 @@ Demande sur le [Discord](https://discord.gg/EqEh7mcE3) ou ouvre une [issue](http
 - ta carte graphique ;
 - ce que tu faisais, et la mission en cours ;
 - si « Rendre les boutons au jeu » a réglé le problème ;
-- après un plantage, les fichiers `crash-last.txt` et `lanceur.log`.
+- si le jeu ne part pas ou plante : le texte du bouton « Diagnostic » du lanceur.
 
 **Trouver ces fichiers :** colle `%LOCALAPPDATA%\RDR2VR\mod` dans la barre d'adresse de l'Explorateur Windows. Ton nom d'utilisateur Windows peut apparaître dedans. Efface-le avant d'envoyer.
 

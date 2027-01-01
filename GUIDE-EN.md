@@ -2,7 +2,7 @@
 
 [Home](README.md) · [Français](GUIDE-FR.md) · [Download](https://github.com/MadDugQc/RDR2VR-releases/releases/latest/download/RDR2VR.zip) · [Discord](https://discord.gg/EqEh7mcE3)
 
-Written for version 0.8.0. Read parts 1 to 4 before you play. Come back to the rest when you need it.
+Written for version 0.8.1. Read parts 1 to 4 before you play. Come back to the rest when you need it.
 
 1. [Before you install](#1-before-you-install)
 2. [Install, step by step](#2-install-step-by-step)
@@ -44,7 +44,7 @@ Everything is described for a right-handed player, with the default settings.
 
 **You need:**
 
-- Red Dead Redemption 2 on PC (Epic, Steam or Rockstar), up to date. The mod is developed with game version 1.0.1491.50.
+- Red Dead Redemption 2 on PC (Epic, Steam or Rockstar), up to date, in version **1.0.1491.50**. The launcher refuses an older version and warns you if yours is newer.
 - Windows 64-bit, with at least **11 GB of free memory** when the game starts.
 - A VR headset connected to the PC through Virtual Desktop, SteamVR or Meta Quest Link.
 - Two motion controllers.
@@ -320,6 +320,7 @@ Gun in the left hand: **X** replaces **A**, and **Y** replaces **B**.
 | Slam fire (pump, lever) | keep the trigger pulled and work the action. Each cycle fires |
 | Hold someone up | point the gun at the person while looking at them |
 | Punch | grip and trigger held, throw a real punch |
+| Mission brawl | just thrust your arm forward, fast, no button; bring it back before the next punch |
 | Block | raise both closed fists near your face |
 | Pistol whip | hit with the butt of the sidearm, or the stock of a long gun held with two hands |
 | Spin a handgun | hold **B** and rock your wrist up and down. Let go to catch it |
@@ -516,7 +517,7 @@ The story has not been played through with the mod yet. **Save before each missi
 | Moment | What to do |
 |---|---|
 | Poker, fishing, rope, chores, horse breaking | buttons and sticks go to the game by themselves. Follow the screen |
-| Interrogation | look at the person to focus, then hold **B** or **Y** to choose |
+| Interrogation | look at the person to focus, then hold **B** or **Y** to choose. Gaze not working after 1.5 s? Hold the trigger of a free hand |
 | Dead Eye tutorial | double click on **A**, gun in hand |
 | "Aim at him", "threaten him" | point your gun at the person while looking at them |
 | View off-center after a scene | VR menu, "Recenter the view" |
@@ -550,11 +551,11 @@ The default settings are a good start.
 
 | Level | Effect |
 |---|---|
+| VR optimised (recommended) | the default: fine textures, scenery visible from very far, costly effects lowered |
 | Performance | most frames per second: simple shadows, water and fog |
-| Balanced | high shadows and trees, costly effects reduced. The default |
+| Balanced | high shadows and trees, costly effects reduced |
 | High | Ultra textures, good shadows and lighting |
 | Ultra VR | maximum wherever it shows in a headset |
-| VR optimised | fine textures, scenery visible from very far, costly effects lowered |
 | My own game settings | nothing is changed, even what hurts in VR |
 
 These levels do not change the game's settings for the screen.
@@ -619,6 +620,12 @@ For the same cost, a high resolution with heavier DLSS or FSR is better than hig
 
 ## 20. Fix a problem
 
+### The game or VR does not start
+
+Click **Diagnostic** in the launcher. It shows how far the startup went, the likely cause and what to do. It also works afterwards, when the game closed by itself.
+
+**Copy the diagnostic** puts the details on the clipboard, ready to paste on Discord. Nothing is sent by itself. Your Windows name, the PC name and email addresses are removed.
+
 ### Installing and starting
 
 | Problem | Solution |
@@ -628,10 +635,15 @@ For the same cost, a high resolution with heavier DLSS or FSR is better than hig
 | "dxgi.dll belongs to another program" | another mod uses this file. Remove it first |
 | "This is not the Script Hook archive" | you clicked an ad. Use the small "Download" in the table |
 | "No OpenXR runtime" | install and open Virtual Desktop, SteamVR or Meta Quest Link |
+| "Your game is too old" | update the game in Steam, Epic or Rockstar, then check the selected folder with "Browse" |
+| "Game version not tested with the mod yet" | check for a mod update. You can still try, but VR may not start |
 | "Memory almost full" | close programs or restart the PC |
 | "Game settings not found" | start the game once on the screen, then close it |
 | "The store did not answer" | open the game from Epic, Steam or Rockstar. VR will still start |
 | "Headset not detected" | connect the headset. VR will then start by itself |
+| "ReShade did not load" | check the game folder and your antivirus quarantine, then run "Setup" again |
+| "ReShade did not load the mod" | it must be ReShade 6.9.1 with add-ons: delete `dxgi.dll` from the game folder, then run "Setup" again |
+| "The VR module did not load" | check your antivirus quarantine for `logic.dll` |
 | "Headset on another graphics card" | Windows: Settings, Display, Graphics. Put the game and the headset on the same card |
 
 ### In the game
@@ -656,7 +668,7 @@ Ask on [Discord](https://discord.gg/EqEh7mcE3) or open an [issue](https://github
 - your graphics card;
 - what you were doing, and the current mission;
 - whether "Give buttons back to the game" solved the problem;
-- after a crash, the files `crash-last.txt` and `lanceur.log`.
+- if the game does not start or crashes: the text of the launcher's "Diagnostic" button.
 
 **To find these files:** paste `%LOCALAPPDATA%\RDR2VR\mod` into the Windows Explorer address bar. Your Windows user name may appear in them. Remove it before you send them.
 
