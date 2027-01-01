@@ -2,7 +2,7 @@
 
 [Home](README.md) · [Français](GUIDE-FR.md) · [Download](https://github.com/MadDugQc/RDR2VR-releases/releases/latest/download/RDR2VR.zip) · [Discord](https://discord.gg/EqEh7mcE3)
 
-Written for version 0.8.1. Read parts 1 to 4 before you play. Come back to the rest when you need it.
+Written for version 0.8.2. Read parts 1 to 4 before you play. Come back to the rest when you need it.
 
 1. [Before you install](#1-before-you-install)
 2. [Install, step by step](#2-install-step-by-step)
