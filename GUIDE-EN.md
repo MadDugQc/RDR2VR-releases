@@ -2,7 +2,7 @@
 
 [Home](README.md) · [Français](GUIDE-FR.md) · [Download](https://github.com/MadDugQc/RDR2VR-releases/releases/latest/download/RDR2VR.zip) · [Discord](https://discord.gg/EqEh7mcE3)
 
-Written for version 0.8.3. Read parts 1 to 4 before you play. Come back to the rest when you need it.
+Written for version 0.8.4. Read parts 1 to 4 before you play. Come back to the rest when you need it.
 
 1. [Before you install](#1-before-you-install)
 2. [Install, step by step](#2-install-step-by-step)
@@ -119,6 +119,8 @@ The page says "All installed". Click "Back". The red button now says **Play in V
 "Desktop shortcut" adds an icon to your desktop.
 
 ## 3. Start a game
+
+**First time you open RDR2 on this PC?** Click "Play on screen" first, wait for the main menu, then quit the game. This creates the game settings the mod needs.
 
 Always do it in this order:
 
@@ -628,6 +630,17 @@ Click **Diagnostic** in the launcher. It shows how far the startup went, the lik
 
 Nothing is sent by itself. Your Windows name, the PC name and email addresses are removed.
 
+### The game crashes while loading
+
+1. Close the game. Open the launcher as administrator: right-click `RDR2VR.exe`, "Run as administrator".
+2. Click **Diagnostic**, then **Clear cache and game settings**.
+3. Click "Play on screen", wait for the main menu, then quit the game.
+4. Play in VR.
+
+This button deletes the graphics card, DirectX, Steam and game caches. All your games use them: their next loading will be longer, once. The game settings are reset, and the old file is kept next to it, renamed. Your saved games, the mod, DLSS and FSR are not touched.
+
+If it still crashes with DLSS, pick FSR in the launcher and send us the zip.
+
 ### Installing and starting
 
 | Problem | Solution |
@@ -640,7 +653,7 @@ Nothing is sent by itself. Your Windows name, the PC name and email addresses ar
 | "Your game is too old" | update the game in Steam, Epic or Rockstar, then check the selected folder with "Browse" |
 | "Game version not tested with the mod yet" | check for a mod update. You can still try, but VR may not start |
 | "Memory almost full" | close programs or restart the PC |
-| "Game settings not found" | start the game once on the screen, then close it |
+| "Game settings not found" | click "Play on screen", wait for the main menu, then close the game |
 | "The store did not answer" | open the game from Epic, Steam or Rockstar. VR will still start |
 | "Headset not detected" | connect the headset. VR will then start by itself |
 | "ReShade did not load" | check the game folder and your antivirus quarantine, then run "Setup" again |

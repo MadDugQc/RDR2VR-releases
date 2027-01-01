@@ -2,7 +2,7 @@
 
 [Accueil](README.md) · [English](GUIDE-EN.md) · [Télécharger](https://github.com/MadDugQc/RDR2VR-releases/releases/latest/download/RDR2VR.zip) · [Discord](https://discord.gg/EqEh7mcE3)
 
-Écrit pour la version 0.8.3. Lis les parties 1 à 4 avant de jouer. Le reste se consulte au besoin.
+Écrit pour la version 0.8.4. Lis les parties 1 à 4 avant de jouer. Le reste se consulte au besoin.
 
 1. [Avant d'installer](#1-avant-dinstaller)
 2. [Installer, étape par étape](#2-installer-étape-par-étape)
@@ -119,6 +119,8 @@ La page affiche « Tout est installé ». Clique « Retour ». Le bouton rouge d
 « Raccourci bureau » ajoute une icône sur le bureau.
 
 ## 3. Lancer une partie
+
+**Première fois que tu ouvres RDR2 sur ce PC ?** Clique d'abord « Jouer sur écran », attends le menu principal, puis quitte le jeu. Le jeu crée ainsi ses réglages, dont le mod a besoin.
 
 Fais-le toujours dans cet ordre :
 
@@ -628,6 +630,17 @@ Clique **Diagnostic** dans le lanceur. Il dit jusqu'où le démarrage est allé,
 
 Rien n'est envoyé tout seul. Ton nom Windows, celui du PC et tes courriels sont retirés.
 
+### Le jeu plante pendant le chargement
+
+1. Ferme le jeu. Ouvre le lanceur en administrateur : clic droit sur `RDR2VR.exe`, « Exécuter en tant qu'administrateur ».
+2. Clique **Diagnostic**, puis **Vider caches et réglages**.
+3. Clique « Jouer sur écran », attends le menu principal, puis quitte le jeu.
+4. Joue en VR.
+
+Ce bouton efface les caches de la carte graphique, de DirectX, de Steam et du jeu. Tous tes jeux s'en servent : leur prochain chargement sera plus long, une seule fois. Les réglages du jeu sont remis à zéro, et l'ancien fichier est gardé à côté, renommé. Tes parties, le mod, DLSS et FSR ne sont pas touchés.
+
+S'il plante encore avec DLSS, choisis FSR dans le lanceur et envoie-nous le zip.
+
 ### Installation et démarrage
 
 | Problème | Solution |
@@ -640,7 +653,7 @@ Rien n'est envoyé tout seul. Ton nom Windows, celui du PC et tes courriels sont
 | « Ton jeu est trop vieux » | mets le jeu à jour dans Steam, Epic ou Rockstar, puis vérifie le dossier choisi avec « Parcourir » |
 | « Version du jeu pas encore essayée » | regarde s'il existe une mise à jour du mod. Tu peux essayer quand même, mais la VR peut ne pas partir |
 | « Mémoire presque pleine » | ferme des programmes ou redémarre le PC |
-| « Réglages du jeu introuvables » | lance le jeu une fois sur écran, puis ferme-le |
+| « Réglages du jeu introuvables » | clique « Jouer sur écran », attends le menu principal, puis ferme le jeu |
 | « La boutique du jeu n'a pas répondu » | ouvre le jeu depuis Epic, Steam ou Rockstar. La VR partira quand même |
 | « Casque non détecté » | connecte le casque. La VR partira ensuite toute seule |
 | « ReShade ne s'est pas chargé » | vérifie le dossier du jeu et la quarantaine de l'antivirus, puis refais « Installation » |
