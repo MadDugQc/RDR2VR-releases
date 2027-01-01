@@ -2,7 +2,7 @@
 
 [Accueil](README.md) · [English](GUIDE-EN.md) · [Télécharger](https://github.com/MadDugQc/RDR2VR-releases/releases/latest/download/RDR2VR.zip) · [Discord](https://discord.gg/EqEh7mcE3)
 
-Écrit pour la version 0.8.2. Lis les parties 1 à 4 avant de jouer. Le reste se consulte au besoin.
+Écrit pour la version 0.8.3. Lis les parties 1 à 4 avant de jouer. Le reste se consulte au besoin.
 
 1. [Avant d'installer](#1-avant-dinstaller)
 2. [Installer, étape par étape](#2-installer-étape-par-étape)
@@ -624,7 +624,9 @@ Change une seule chose à la fois, dans cet ordre :
 
 Clique **Diagnostic** dans le lanceur. Il dit jusqu'où le démarrage est allé, la cause probable et quoi faire. Il marche aussi après coup, quand le jeu s'est fermé tout seul.
 
-**Copier le diagnostic** met le détail dans le presse-papiers, prêt à coller sur Discord. Rien n'est envoyé tout seul. Ton nom Windows, celui du PC et tes courriels sont retirés.
+**Créer le zip pour débogage** rassemble tous les journaux et réglages utiles dans un seul fichier, sur ton Bureau. Fais-le pendant que le problème est à l'écran, si tu peux, puis envoie ce fichier avec ton message. **Copier le texte** met seulement le résumé dans le presse-papiers.
+
+Rien n'est envoyé tout seul. Ton nom Windows, celui du PC et tes courriels sont retirés.
 
 ### Installation et démarrage
 
@@ -668,7 +670,7 @@ Demande sur le [Discord](https://discord.gg/EqEh7mcE3) ou ouvre une [issue](http
 - ta carte graphique ;
 - ce que tu faisais, et la mission en cours ;
 - si « Rendre les boutons au jeu » a réglé le problème ;
-- si le jeu ne part pas ou plante : le texte du bouton « Diagnostic » du lanceur.
+- le zip du bouton « Diagnostic », puis « Créer le zip pour débogage », du lanceur.
 
 **Trouver ces fichiers :** colle `%LOCALAPPDATA%\RDR2VR\mod` dans la barre d'adresse de l'Explorateur Windows. Ton nom d'utilisateur Windows peut apparaître dedans. Efface-le avant d'envoyer.
 

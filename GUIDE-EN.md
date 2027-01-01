@@ -2,7 +2,7 @@
 
 [Home](README.md) · [Français](GUIDE-FR.md) · [Download](https://github.com/MadDugQc/RDR2VR-releases/releases/latest/download/RDR2VR.zip) · [Discord](https://discord.gg/EqEh7mcE3)
 
-Written for version 0.8.2. Read parts 1 to 4 before you play. Come back to the rest when you need it.
+Written for version 0.8.3. Read parts 1 to 4 before you play. Come back to the rest when you need it.
 
 1. [Before you install](#1-before-you-install)
 2. [Install, step by step](#2-install-step-by-step)
@@ -624,7 +624,9 @@ For the same cost, a high resolution with heavier DLSS or FSR is better than hig
 
 Click **Diagnostic** in the launcher. It shows how far the startup went, the likely cause and what to do. It also works afterwards, when the game closed by itself.
 
-**Copy the diagnostic** puts the details on the clipboard, ready to paste on Discord. Nothing is sent by itself. Your Windows name, the PC name and email addresses are removed.
+**Make the debug zip** gathers all the useful logs and settings in one file on your Desktop. Do it while the problem is on screen if you can, then send that file with your message. **Copy the text** only puts the summary on the clipboard.
+
+Nothing is sent by itself. Your Windows name, the PC name and email addresses are removed.
 
 ### Installing and starting
 
@@ -668,7 +670,7 @@ Ask on [Discord](https://discord.gg/EqEh7mcE3) or open an [issue](https://github
 - your graphics card;
 - what you were doing, and the current mission;
 - whether "Give buttons back to the game" solved the problem;
-- if the game does not start or crashes: the text of the launcher's "Diagnostic" button.
+- the zip from the launcher's "Diagnostic" button, then "Make the debug zip".
 
 **To find these files:** paste `%LOCALAPPDATA%\RDR2VR\mod` into the Windows Explorer address bar. Your Windows user name may appear in them. Remove it before you send them.
 
