@@ -2,7 +2,7 @@
 
 [Accueil](README.md) · [English](GUIDE-EN.md) · [Télécharger](https://github.com/MadDugQc/RDR2VR-releases/releases/latest/download/RDR2VR.zip) · [Discord](https://discord.gg/EqEh7mcE3)
 
-Écrit pour la version 0.8.4. Lis les parties 1 à 4 avant de jouer. Le reste se consulte au besoin.
+Écrit pour la version 0.8.5. Lis les parties 1 à 4 avant de jouer. Le reste se consulte au besoin.
 
 1. [Avant d'installer](#1-avant-dinstaller)
 2. [Installer, étape par étape](#2-installer-étape-par-étape)
@@ -138,7 +138,7 @@ Charge une sauvegarde dans un endroit calme, loin des gens. **Tes coups touchent
 
 ### Ouvrir le menu VR
 
-Appuie sur **Menu**, sur la manette gauche. Pointe un bouton et presse la gâchette. **B** ferme le menu.
+Appuie sur **Menu**, sur la manette gauche. Pointe un bouton et presse la gâchette. **B** ferme le menu. Avec SteamVR, tu peux aussi tenir les deux sticks enfoncés un peu plus d'une demi-seconde.
 
 ### Calibrer ton corps
 
@@ -639,7 +639,7 @@ Rien n'est envoyé tout seul. Ton nom Windows, celui du PC et tes courriels sont
 
 Ce bouton efface les caches de la carte graphique, de DirectX, de Steam et du jeu. Tous tes jeux s'en servent : leur prochain chargement sera plus long, une seule fois. Les réglages du jeu sont remis à zéro, et l'ancien fichier est gardé à côté, renommé. Tes parties, le mod, DLSS et FSR ne sont pas touchés.
 
-S'il plante encore avec DLSS, choisis FSR dans le lanceur et envoie-nous le zip.
+S'il plante encore, retourne dans **Diagnostic**, clique **Créer le zip pour débogage** et envoie-le nous. Il contient ce qui s'est passé pendant le chargement.
 
 ### Installation et démarrage
 

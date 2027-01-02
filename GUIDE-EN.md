@@ -2,7 +2,7 @@
 
 [Home](README.md) · [Français](GUIDE-FR.md) · [Download](https://github.com/MadDugQc/RDR2VR-releases/releases/latest/download/RDR2VR.zip) · [Discord](https://discord.gg/EqEh7mcE3)
 
-Written for version 0.8.4. Read parts 1 to 4 before you play. Come back to the rest when you need it.
+Written for version 0.8.5. Read parts 1 to 4 before you play. Come back to the rest when you need it.
 
 1. [Before you install](#1-before-you-install)
 2. [Install, step by step](#2-install-step-by-step)
@@ -138,7 +138,7 @@ Load a save in a quiet place, away from people. **Your punches really hit.**
 
 ### Open the VR menu
 
-Press **Menu** on the left controller. Point at a button and pull the trigger. **B** closes the menu.
+Press **Menu** on the left controller. Point at a button and pull the trigger. **B** closes the menu. With SteamVR, you can also hold both sticks pressed for a little over half a second.
 
 ### Calibrate your body
 
@@ -639,7 +639,7 @@ Nothing is sent by itself. Your Windows name, the PC name and email addresses ar
 
 This button deletes the graphics card, DirectX, Steam and game caches. All your games use them: their next loading will be longer, once. The game settings are reset, and the old file is kept next to it, renamed. Your saved games, the mod, DLSS and FSR are not touched.
 
-If it still crashes with DLSS, pick FSR in the launcher and send us the zip.
+If it still crashes, go back to **Diagnostic**, create the debug zip and send it to us. It contains what happened during loading.
 
 ### Installing and starting
 
